@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "pp_higherhrnet_model.pth",
+      "run": "pp_higherhrnet",
+      "sha256": "3203efc7d3d5d831b20d8671324046d796fdad257309e2f54dc806c07029b3bd",
+      "mb": 12.6
+    }
+  ]
+}
