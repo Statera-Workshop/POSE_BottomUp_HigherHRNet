@@ -1,0 +1,31 @@
+{
+  "model": "pp_higherhrnet_s778",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "joint_F1",
+  "value": 0.9980597108343243,
+  "baseline": 0.6714652312699505,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7715
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 22:04:48",
+  "extra": {
+    "params": 3109063,
+    "data": "synthetic",
+    "light_reimplementation": true,
+    "seed": 778,
+    "bs": 16,
+    "simple_reference": 0.6714652312699505,
+    "train_min": 6.0,
+    "peak_vram_gb": 1.08,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.790445563669006,
+  "last10_loss": 0.011032421748386695,
+  "steps": 12000,
+  "gpu_h": 0.1,
+  "end": "2026-12-30 22:10:48"
+}
